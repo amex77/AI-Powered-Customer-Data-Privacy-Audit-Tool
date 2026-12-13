@@ -239,17 +239,11 @@ st.markdown(f"""
 </div>
 """, unsafe_allow_html=True)
 
-link_col1, link_col2, link_col3 = st.columns(3)
-link_col1.link_button(
-    "⭐ View Source Code on GitHub",
-    "https://github.com/amex77/AI-Powered-Customer-Data-Privacy-Audit-Tool",
-)
-link_col2.link_button("💼 LinkedIn", "https://www.linkedin.com/in/amex")
-link_col3.link_button("🐙 GitHub · amex77", "https://github.com/amex77")
+st.link_button("💼 LinkedIn", "https://www.linkedin.com/in/amex")
 
 st.sidebar.markdown("### 👨‍💻 Ashish Kumar Mishra")
 st.sidebar.caption("Data Privacy & Risk Analyst · New Delhi, India")
-st.sidebar.markdown("[LinkedIn](https://www.linkedin.com/in/amex) · [GitHub](https://github.com/amex77)")
+st.sidebar.markdown("[LinkedIn](https://www.linkedin.com/in/amex)")
 st.sidebar.markdown("---")
 # ---------- Data source ----------
 SAMPLE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "synthetic_customers.csv")
