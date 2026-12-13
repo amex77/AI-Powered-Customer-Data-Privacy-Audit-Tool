@@ -239,7 +239,12 @@ st.markdown(f"""
 </div>
 """, unsafe_allow_html=True)
 
-st.link_button("💼 LinkedIn", "https://www.linkedin.com/in/amex")
+link_col1, link_col2 = st.columns(2)
+link_col1.link_button(
+    "⭐ View Source Code on GitHub",
+    "https://github.com/amex77/AI-Powered-Customer-Data-Privacy-Audit-Tool",
+)
+link_col2.link_button("💼 LinkedIn", "https://www.linkedin.com/in/amex")
 
 st.sidebar.markdown("### 👨‍💻 Ashish Kumar Mishra")
 st.sidebar.caption("Data Privacy & Risk Analyst · New Delhi, India")
