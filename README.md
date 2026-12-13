@@ -10,7 +10,7 @@ reports.
 
 **Live Application**
 
-https://privacy-audit-tool.streamlit.app/
+https://ai-privacy-audit-tool.streamlit.app/
 
 **GitHub Repository**
 
